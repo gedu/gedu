@@ -1,32 +1,19 @@
+![Pilo waving from Edu's workbench, between a phone and a terminal](images/workbench.svg)
 
-![Header](https://github.com/gedu/gedu/blob/main/images/git_header.jpg "Header")
-### Hi there 👋
-I'm a mobile lead developer
+| | |
+|---|---|
+| **Now** | [Agent Pilo](https://agentpilo.app): an AI social media manager for local businesses. Pilo plans the week, writes the posts and makes the images. |
+| **Mobile** | Android (Kotlin) · iOS (Swift) · Flutter · React Native + Expo |
+| **Agents** | Claude Code · Pi · OpenCode: skills, handoffs, review loops |
 
-## Techs
+### Tools I made
+- [perf-vibe](https://github.com/gedu/perf-vibe): Maestro + Flashlight runs, SQLite history, a CI gate on slowdowns
+- [design-compiler](https://github.com/gedu/design-compiler): Claude Design export to compiling UI for four platforms
+- [agent-handoff](https://github.com/gedu/agent-handoff): plan in one agent, implement in another
+- [herdr-plugins](https://github.com/gedu/herdr-plugins): PR pane and issue cards for agent sessions
 
-![](https://img.shields.io/badge/Android-Kotlin%2FJava-green)
-![](https://img.shields.io/badge/Flutter-Dart%20-blue)
-![](https://img.shields.io/badge/React--Native-TS%20-blue)
-![](https://img.shields.io/badge/iOS-ObjectiveC%2FSwift-lightgrey)
+### Teaching
+- [ai-pilot-learning](https://github.com/gedu/ai-pilot-learning): learn to code with AI, one prompt a day (Spanish)
+- Older: GDG talk on [chaos_arch](https://github.com/gedu/chaos_arch)
 
-## Stats
-
-<a href="https://github.com/gedu/gedu">
-  <img align="center" src="https://github-readme-stats.vercel.app/api/top-langs/?username=gedu&hide=html,text&title_color=ffffff&text_color=c9cacc&icon_color=2bbc8a&bg_color=1d1f21&langs_count=6" />
-</a>
-
-<!--
-**gedu/gedu** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+[agentpilo.app](https://agentpilo.app) · [X](https://x.com/teddydroid07)

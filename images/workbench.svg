@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 360" width="1280" height="360" role="img" aria-labelledby="t d">
+<title id="t">Edu's workbench</title>
+<desc id="d">Pilo, a small cream-coloured mascot with a green stem, sits on a workbench between a phone showing a social post and a terminal running Edu's tools, and waves.</desc>
+<style>
+  .bg{fill:#fbf9f2}.ink{fill:#1b1c17}.mute{fill:#5e6259}.acc{fill:#3f7a55}.line{stroke:#1b1c17}
+  .wood{fill:#d9c9a8}.woodd{fill:#bfa97f}
+  .term{fill:#1b1c17}.tbar{fill:#2c2e27}.tx{fill:#e9e6da}.tok{fill:#7fd19b}.tdim{fill:#9a9c90}
+  .phone{fill:#ffffff;stroke:#1b1c17}.scr1{fill:#c3e3cd}.scr2{fill:#e8e1cf}
+  .pilo{fill:#f8f3e2;stroke:#d9cfa8}.stem{stroke:#5a8f6e}.face{stroke:#1b1c17}.blush{fill:#f2b8b8}
+  .shadow{fill:#1b1c17;opacity:.08}
+  .sans{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif}
+  .mono{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+  .arm{transform-origin:842px 262px;animation:wave 2.4s ease-in-out infinite}
+  @keyframes wave{0%,60%,100%{transform:rotate(0)}70%{transform:rotate(-16deg)}80%{transform:rotate(8deg)}90%{transform:rotate(-12deg)}}
+  .l{opacity:0;animation:type 12s steps(1) infinite}
+  .l2{animation-delay:.8s}.l3{animation-delay:2s}.l4{animation-delay:2.8s}.l5{animation-delay:4s}.l6{animation-delay:4.8s}.l7{animation-delay:6s}
+  @keyframes type{0%{opacity:1}92%{opacity:1}100%{opacity:0}}
+  .cur{animation:blink 1s steps(1) infinite}@keyframes blink{50%{opacity:0}}
+  @media (prefers-color-scheme:dark){
+    .bg{fill:#12140f}.ink{fill:#ece9dd}.mute{fill:#a3a597}.acc{fill:#7fd19b}.line{stroke:#ece9dd}
+    .wood{fill:#4a3f2c}.woodd{fill:#3a3122}.term{fill:#0a0b08;stroke:#33362d}.tbar{fill:#1d1f19}
+    .phone{fill:#1d1f19;stroke:#ece9dd}.scr1{fill:#2f5b40}.scr2{fill:#3a3c33}.shadow{opacity:.35}
+  }
+  @media (prefers-reduced-motion:reduce){.arm,.cur{animation:none}.l{animation:none;opacity:1}}
+</style>
+<rect class="bg" width="1280" height="360" rx="16"/>
+
+<!-- words -->
+<text class="ink sans" x="56" y="138" font-size="76" font-weight="800" letter-spacing="-2">Edu</text>
+<text class="mute sans" x="58" y="188" font-size="24">Mobile lead in Spain.</text>
+<text class="ink sans" x="58" y="228" font-size="24">I build apps, and the tools</text>
+<text class="ink sans" x="58" y="260" font-size="24">coding agents use to build them.</text>
+<text class="acc sans" x="58" y="312" font-size="18" font-weight="700">now → agentpilo.app</text>
+
+<!-- bench -->
+<rect class="woodd" x="600" y="312" width="16" height="40"/>
+<rect class="woodd" x="1196" y="312" width="16" height="40"/>
+<rect class="wood" x="576" y="298" width="660" height="18" rx="4"/>
+
+<!-- phone with a post -->
+<g transform="rotate(-4 664 205)">
+  <rect class="phone" x="604" y="112" width="122" height="188" rx="18" stroke-width="3"/>
+  <rect class="scr1" x="616" y="134" width="98" height="78" rx="6"/>
+  <circle cx="690" cy="154" r="11" fill="#f6d77a"/>
+  <path d="M616 212 L648 178 L670 196 L688 182 L714 212 Z" fill="#5a8f6e" opacity=".7"/>
+  <rect class="scr2" x="616" y="222" width="80" height="8" rx="4"/>
+  <rect class="scr2" x="616" y="238" width="62" height="8" rx="4"/>
+  <path d="M624 268 c-6 -7 -14 0 -8 7 l8 8 l8 -8 c6 -7 -2 -14 -8 -7z" fill="#e0707a"/>
+  <rect class="scr2" x="644" y="266" width="40" height="8" rx="4"/>
+</g>
+
+<!-- Pilo -->
+<ellipse class="shadow" cx="790" cy="300" rx="58" ry="5"/>
+<path class="stem" d="M786 212 C784 192 796 182 808 192" fill="none" stroke-width="9" stroke-linecap="round"/>
+<rect class="pilo" x="736" y="206" width="110" height="94" rx="44" stroke-width="3"/>
+<circle class="pilo" cx="738" cy="270" r="12" stroke-width="3"/>
+<g class="arm">
+  <path d="M836 266 C856 262 862 248 862 232" fill="none" stroke="#d9cfa8" stroke-width="17" stroke-linecap="round"/>
+  <path d="M836 266 C856 262 862 248 862 232" fill="none" stroke="#f8f3e2" stroke-width="11" stroke-linecap="round"/>
+  <circle class="pilo" cx="862" cy="226" r="12" stroke-width="3"/>
+</g>
+<circle class="blush" cx="762" cy="258" r="8" opacity=".7"/>
+<circle class="blush" cx="820" cy="258" r="8" opacity=".7"/>
+<g class="face" fill="none" stroke-width="4" stroke-linecap="round">
+  <path d="M762 246 q8 -7 16 0"/><path d="M804 246 q8 -7 16 0"/><path d="M782 264 q9 6 18 0"/>
+</g>
+
+<!-- terminal -->
+<rect class="term" x="890" y="62" width="330" height="236" rx="12"/>
+<rect class="tbar" x="890" y="62" width="330" height="30" rx="12"/>
+<rect class="tbar" x="890" y="80" width="330" height="12"/>
+<circle cx="910" cy="77" r="6" fill="#ec6a5e"/><circle cx="930" cy="77" r="6" fill="#f4bf4f"/><circle cx="950" cy="77" r="6" fill="#61c554"/>
+<g class="mono" font-size="15">
+  <text class="tx l" x="910" y="122">$ perfvibe run --gate</text>
+  <text class="tok l l2" x="910" y="146">  ✓ no regressions</text>
+  <text class="tx l l3" x="910" y="176">$ handoff plan</text>
+  <text class="tdim l l4" x="910" y="200">  → claude plans, pi codes</text>
+  <text class="tx l l5" x="910" y="230">$ design-compiler run</text>
+  <text class="tdim l l6" x="910" y="254">  → compose · swiftui · rn</text>
+  <text class="tx l l7" x="910" y="282">$ <tspan class="cur">▍</tspan></text>
+</g>
+</svg>
